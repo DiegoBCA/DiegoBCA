@@ -1,5 +1,3 @@
-### Diego Bedolla Carrillo
-
 B.S. in Computer Systems Engineering @ **UDLAP**.  
 Focused on **digital hardware design (FPGA / RISC-V)**, **computer vision**, and **applied machine learning**, with a strong interest in scientific computing and hardware-aware systems.
 
