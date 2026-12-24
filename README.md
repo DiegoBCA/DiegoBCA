@@ -1,17 +1,21 @@
-B.S. in Computer Systems Engineering @ **UDLAP**.  
-Focused on **digital hardware design (FPGA / RISC-V)**, **computer vision**, and **applied machine learning**, with a strong interest in scientific computing and hardware-aware systems.
+### Diego Bedolla Carrillo
 
-#### Selected Engineering Work
-| Project | Domain | Key Highlights |
+Computer Systems Engineering student at **UDLAP** (Puebla, Mexico, GPA 9.1/10.0).  
+Working on **applied AI** (computer vision, LLM agents with MCP), **application & hardware security**, and low-level systems.
+
+#### Selected Projects
+| Project | Focus | Highlights |
 | :--- | :--- | :--- |
-| [**Artificial_Vision_Hands**](https://github.com/DiegoBCA/Artificial_Vision_Hands) | Computer Vision · Python | CPU-only 2D hand tracking & fuzzy grasp detection; DexYCB ablation study (+15.35 pp Event F1, −29% jitter) & IEEE report. |
-| [**SHA-256_FPGA**](https://github.com/DiegoBCA/SHA-256_FPGA) | Digital Hardware · Verilog | 67-cycle FIPS 180-4 SHA-256 accelerator across dual Intel MAX 10 (DE10-Lite) FPGAs with 115,200 bps UART integrity check. |
-| [**simon_says**](https://github.com/DiegoBCA/simon_says) | Computer Architecture · VHDL | Custom 32-bit single-cycle RISC-V core, 8-state FSM & 4-bit HD44780 LCD driver synthesized on Xilinx PYNQ-Z1 (Vivado). |
-| [**wine_selector**](https://github.com/DiegoBCA/wine_selector) | Classical ML · scikit-learn | Dimensionality reduction (PCA 95% variance, t-SNE), K-Means clustering & class-balanced Random Forest vs. SVC evaluation. |
+| [**Artificial_Vision_Hands**](https://github.com/DiegoBCA/Artificial_Vision_Hands) | Computer Vision · Python | CPU-only 2D hand tracking & fuzzy grasp detection; DexYCB ablation study (+15.35 pp Event F1, -29% jitter) & IEEE report. |
+| [**AlpacaAI (SIGMA IA)**](https://github.com/DiegoBCA/AlpacaAI) | AI Agents & Guardrails · FastAPI / MCP | Autonomous trading agent (LabLab.ai x Alpaca Hackathon) using NVIDIA NIM, 35+ MCP tools, backend Risk Gates & pytest suites. |
+| [**bestopay2000 (BestoPay)**](https://github.com/DiegoBCA/bestopay2000) | AppSec & Multimodal AI · Next.js / TS | CoDi (Banxico) payment app with server-side pricing, standardwebhooks signature verification, 360s locking (409) & Gemini receipt scanner. |
+| [**SHA-256_FPGA**](https://github.com/DiegoBCA/SHA-256_FPGA) | Hardware Cryptography · Verilog | Standalone 67-cycle FIPS 180-4 SHA-256 core across dual Intel MAX 10 FPGAs with 115,200 bps UART integrity check. |
+| [**OS-concurrency-simulator**](https://github.com/DiegoBCA/OS-concurrency-simulator) | Linux & Systems · C / pthread | Multi-threaded simulation reproducing race conditions (-O0) and fixing them with POSIX semaphores and mutexes. |
+| [**wine_selector**](https://github.com/DiegoBCA/wine_selector) | Classical ML · scikit-learn | Leak-free classification pipeline (0.9104 ROC-AUC, 5-fold CV 0.9141) with PCA ablation, t-SNE & K-Means. |
 
 #### Core Stack & Credentials
-- **Hardware & HDL:** Verilog, VHDL, Intel Quartus Prime, Xilinx Vivado, RISC-V, UART, Digital Logic Design
-- **AI & Scientific Computing:** Python, OpenCV, MediaPipe, scikit-learn, NumPy, SciPy, Pandas
-- **Credentials & Recognition:** AMD ROCm Certified Associate · 2x NASA Space Apps Galactic Problem Solver (2025, 2026)
+- **AI & ML:** Python, OpenCV, MediaPipe, scikit-learn, NumPy, SciPy, Pandas, LLM APIs (NVIDIA NIM, Gemini), MCP, AMD ROCm
+- **Security & Systems:** FIPS 180-4 SHA-256, Cryptographic Webhooks (`standardwebhooks`), Zod Validation, Linux, C (`pthread`), Verilog, VHDL
+- **Credentials:** AMD ROCm Certified Associate · Google Cloud Security & Cisco Cybersecurity Credentials · 2x NASA Space Apps Galactic Problem Solver (2025, 2026)
 
-*Open to international research and engineering internships (Summer 2027).*
+*Open to remote international and Mexico engineering roles in AI and Cybersecurity.*
